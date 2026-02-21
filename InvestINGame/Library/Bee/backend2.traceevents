@@ -1,0 +1,282 @@
+{ "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
+,{ "pid":12345, "tid":0, "ts":1690899686267764, "dur":15017, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1690899686282792, "dur":136, "ph":"X", "name": "RemoveStaleOutputs",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1690899686282972, "dur":669, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1690899686283731, "dur":50, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"Player" }}
+,{ "pid":12345, "tid":0, "ts":1690899686283826, "dur":66, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles Builds/InvestINGame_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":0, "ts":1690899686283967, "dur":90, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles Builds/InvestINGame_Data/level0.resS" }}
+,{ "pid":12345, "tid":0, "ts":1690899686284089, "dur":108, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles Builds/InvestINGame_Data/level1.resS" }}
+,{ "pid":12345, "tid":0, "ts":1690899686284243, "dur":61, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles Builds/InvestINGame_Data/level2.resS" }}
+,{ "pid":12345, "tid":0, "ts":1690899686284310, "dur":53, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles Builds/InvestINGame_Data/resources.assets" }}
+,{ "pid":12345, "tid":0, "ts":1690899686284473, "dur":96, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles Builds/InvestINGame_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":0, "ts":1690899686284607, "dur":67, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles Builds/InvestINGame_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":0, "ts":1690899686284729, "dur":58, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles Builds/InvestINGame_Data/sharedassets1.resource" }}
+,{ "pid":12345, "tid":0, "ts":1690899686284793, "dur":83, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles Builds/InvestINGame_Data/sharedassets2.assets" }}
+,{ "pid":12345, "tid":0, "ts":1690899686285148, "dur":93, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":0, "ts":1690899686285252, "dur":50, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"WriteText Library/Bee/artifacts/csharpactions/boot.config_tyr4.info" }}
+,{ "pid":12345, "tid":0, "ts":1690899686285409, "dur":75, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles Builds/InvestINGame_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1690899686285796, "dur":85, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles Builds/InvestINGame_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1690899686286016, "dur":55, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles Builds/InvestINGame_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1690899686283719, "dur":5692, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1690899686289413, "dur":247505, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1690899686536919, "dur":157, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1690899686537077, "dur":58, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1690899686537227, "dur":1729, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1690899686284134, "dur":5286, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1690899686289422, "dur":6921, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1690899686301257, "dur":75, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1690899686300255, "dur":1093, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/csharpactions/boot.config_tyr4.info" }}
+,{ "pid":12345, "tid":1, "ts":1690899686301353, "dur":232, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1690899686301603, "dur":136, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":1, "ts":1690899686302039, "dur":143, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\mark_\\Unity Games\\InvestINGame\\Library\\Bee\\PlayerScriptAssemblies\\Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":1, "ts":1690899686302184, "dur":268, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\mark_\\Unity Games\\InvestINGame\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":1, "ts":1690899686302453, "dur":412, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\mark_\\Unity Games\\InvestINGame\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":1, "ts":1690899686302867, "dur":498, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\mark_\\Unity Games\\InvestINGame\\Library\\Bee\\PlayerScriptAssemblies\\Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":1, "ts":1690899686303368, "dur":762, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\mark_\\Unity Games\\InvestINGame\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":1, "ts":1690899686304132, "dur":169, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\mark_\\Unity Games\\InvestINGame\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":1, "ts":1690899686304303, "dur":526, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\mark_\\Unity Games\\InvestINGame\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":1, "ts":1690899686304908, "dur":147, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\Player4ac7b1fe-inputdata.json" }}
+,{ "pid":12345, "tid":1, "ts":1690899686301351, "dur":3871, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1690899686305717, "dur":74, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1690899686306259, "dur":223442, "ph":"X", "name": "AddBootConfigGUID",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1690899686535388, "dur":151, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1690899686535387, "dur":153, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/InvestINGame_Data/boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1690899686535580, "dur":1299, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/boot.config" }}
+,{ "pid":12345, "tid":2, "ts":1690899686284285, "dur":5154, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1690899686289441, "dur":1564, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1690899686291006, "dur":5343, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1690899686296382, "dur":99, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\mconfig\\config.xml" }}
+,{ "pid":12345, "tid":2, "ts":1690899686296361, "dur":121, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":2, "ts":1690899686299079, "dur":2387, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":2, "ts":1690899686301576, "dur":79, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":2, "ts":1690899686302419, "dur":1482, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":2, "ts":1690899686304029, "dur":97, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\2.0\\web.config" }}
+,{ "pid":12345, "tid":2, "ts":1690899686304026, "dur":101, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":2, "ts":1690899686304428, "dur":2158, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":2, "ts":1690899686306674, "dur":87, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Temp\\StagingArea\\WindowsPlayer.exe" }}
+,{ "pid":12345, "tid":2, "ts":1690899686306673, "dur":89, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/InvestINGame.exe" }}
+,{ "pid":12345, "tid":2, "ts":1690899686306779, "dur":3152, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame.exe" }}
+,{ "pid":12345, "tid":2, "ts":1690899686310067, "dur":4457, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":2, "ts":1690899686314627, "dur":3518, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":2, "ts":1690899686318280, "dur":4178, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":2, "ts":1690899686322580, "dur":5326, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":2, "ts":1690899686328119, "dur":870, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1690899686328994, "dur":3194, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":2, "ts":1690899686332295, "dur":3520, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1690899686336000, "dur":2886, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1690899686339004, "dur":4106, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1690899686343258, "dur":5437, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1690899686348802, "dur":2354, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1690899686351262, "dur":2042, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1690899686358605, "dur":701, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1690899686353422, "dur":5898, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1690899686359492, "dur":2633, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1690899686362280, "dur":2524, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1690899686368775, "dur":456, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1690899686364908, "dur":4338, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/sharedassets2.assets" }}
+,{ "pid":12345, "tid":2, "ts":1690899686369481, "dur":2091, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":2, "ts":1690899686371883, "dur":3526, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":2, "ts":1690899686375645, "dur":2310, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/resources.assets" }}
+,{ "pid":12345, "tid":2, "ts":1690899686378077, "dur":1988, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/level2.resS" }}
+,{ "pid":12345, "tid":2, "ts":1690899686380227, "dur":7777, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/level1.resS" }}
+,{ "pid":12345, "tid":2, "ts":1690899686388134, "dur":2061, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":2, "ts":1690899686390281, "dur":146621, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1690899686284219, "dur":5205, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1690899686289436, "dur":1462, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1690899686290898, "dur":607, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1690899686291505, "dur":4845, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1690899686296361, "dur":93, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":3, "ts":1690899686298018, "dur":3418, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":3, "ts":1690899686301515, "dur":74, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":3, "ts":1690899686301609, "dur":2464, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":3, "ts":1690899686304146, "dur":64, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":3, "ts":1690899686304516, "dur":2215, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":3, "ts":1690899686306814, "dur":76, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/InvestINGame_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":3, "ts":1690899686307617, "dur":7238, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":3, "ts":1690899686315041, "dur":3099, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":3, "ts":1690899686318308, "dur":3783, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":3, "ts":1690899686322192, "dur":4669, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":3, "ts":1690899686326985, "dur":2552, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":3, "ts":1690899686329709, "dur":3517, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1690899686333410, "dur":3512, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1690899686337021, "dur":3186, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1690899686340633, "dur":3149, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1690899686343898, "dur":3517, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1690899686347783, "dur":3039, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1690899686351022, "dur":2187, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1690899686353308, "dur":3733, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1690899686357193, "dur":2443, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1690899686359744, "dur":2315, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1690899686362178, "dur":2345, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1690899686364634, "dur":18917, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/sharedassets2.assets.resS" }}
+,{ "pid":12345, "tid":3, "ts":1690899686383683, "dur":3270, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/level0" }}
+,{ "pid":12345, "tid":3, "ts":1690899686387074, "dur":2697, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":3, "ts":1690899686390081, "dur":146825, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1690899686284346, "dur":5101, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1690899686289450, "dur":1801, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1690899686291251, "dur":5117, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1690899686296385, "dur":131, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.5\\web.config" }}
+,{ "pid":12345, "tid":4, "ts":1690899686296369, "dur":148, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":4, "ts":1690899686299811, "dur":2697, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":4, "ts":1690899686302587, "dur":64, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.0\\machine.config" }}
+,{ "pid":12345, "tid":4, "ts":1690899686302584, "dur":69, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":4, "ts":1690899686302731, "dur":2224, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":4, "ts":1690899686305035, "dur":64, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":4, "ts":1690899686305234, "dur":2679, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":4, "ts":1690899686317450, "dur":114, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1690899686308318, "dur":9263, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":4, "ts":1690899686318094, "dur":79, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1690899686318178, "dur":3426, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":4, "ts":1690899686321771, "dur":3138, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":4, "ts":1690899686328224, "dur":747, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1690899686325011, "dur":4574, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":4, "ts":1690899686329711, "dur":2822, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1690899686332660, "dur":3659, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1690899686336452, "dur":3784, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1690899686340352, "dur":3580, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1690899686344065, "dur":3343, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1690899686347552, "dur":62, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1690899686347618, "dur":1936, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1690899686349657, "dur":3203, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1690899686353016, "dur":2522, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1690899686358285, "dur":54, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1690899686355691, "dur":2704, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1690899686358515, "dur":3331, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1690899686361974, "dur":3094, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1690899686380995, "dur":67, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1690899686365198, "dur":15884, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":4, "ts":1690899686381287, "dur":2748, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/level1" }}
+,{ "pid":12345, "tid":4, "ts":1690899686384226, "dur":5822, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/globalgamemanagers.assets.resS" }}
+,{ "pid":12345, "tid":4, "ts":1690899686390161, "dur":146744, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1690899686284501, "dur":4952, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1690899686289455, "dur":1608, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1690899686291064, "dur":5282, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1690899686296368, "dur":86, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1690899686298531, "dur":2701, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/app.info" }}
+,{ "pid":12345, "tid":5, "ts":1690899686301239, "dur":118, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.5\\machine.config" }}
+,{ "pid":12345, "tid":5, "ts":1690899686301236, "dur":123, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":5, "ts":1690899686301492, "dur":2383, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":5, "ts":1690899686303985, "dur":78, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":5, "ts":1690899686304561, "dur":1632, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":5, "ts":1690899686306275, "dur":64, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\EmbedRuntime\\mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":5, "ts":1690899686306272, "dur":69, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":5, "ts":1690899686306456, "dur":16125, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":5, "ts":1690899686328258, "dur":611, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1690899686322690, "dur":6597, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":5, "ts":1690899686330085, "dur":2630, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1690899686332815, "dur":3012, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1690899686335971, "dur":117, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1690899686336104, "dur":3570, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1690899686339813, "dur":3409, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1690899686343390, "dur":3238, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1690899686346874, "dur":6208, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1690899686358507, "dur":776, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1690899686353214, "dur":6085, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1690899686359615, "dur":3000, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1690899686362720, "dur":2302, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1690899686365117, "dur":39109, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/sharedassets1.resource" }}
+,{ "pid":12345, "tid":5, "ts":1690899686404324, "dur":132604, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1690899686284619, "dur":4841, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1690899686289463, "dur":1672, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1690899686291135, "dur":5318, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1690899686296454, "dur":74, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":6, "ts":1690899686299776, "dur":3253, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":6, "ts":1690899686303119, "dur":136, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":6, "ts":1690899686303278, "dur":1836, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":6, "ts":1690899686305190, "dur":73, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":6, "ts":1690899686305529, "dur":1705, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":6, "ts":1690899686308198, "dur":6284, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":6, "ts":1690899686314593, "dur":2401, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":6, "ts":1690899686317102, "dur":2764, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":6, "ts":1690899686320006, "dur":3695, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":6, "ts":1690899686328178, "dur":714, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1690899686323885, "dur":5644, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":6, "ts":1690899686329638, "dur":2540, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1690899686332304, "dur":3490, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1690899686335905, "dur":3959, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1690899686339979, "dur":3302, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1690899686343395, "dur":3458, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1690899686346959, "dur":2977, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1690899686350115, "dur":2737, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1690899686359095, "dur":262, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1690899686352971, "dur":6396, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1690899686359487, "dur":4346, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1690899686368361, "dur":652, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1690899686363951, "dur":5092, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/sharedassets2.resource" }}
+,{ "pid":12345, "tid":6, "ts":1690899686369178, "dur":182, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1690899686369365, "dur":22189, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":6, "ts":1690899686391738, "dur":145191, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1690899686284707, "dur":4760, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1690899686289471, "dur":1654, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1690899686291125, "dur":5241, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1690899686296368, "dur":117, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":7, "ts":1690899686301258, "dur":147, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1690899686298754, "dur":3004, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":7, "ts":1690899686301841, "dur":102, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.0\\web.config" }}
+,{ "pid":12345, "tid":7, "ts":1690899686301838, "dur":107, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":7, "ts":1690899686302484, "dur":3001, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":7, "ts":1690899686305628, "dur":200, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\EmbedRuntime\\MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686305626, "dur":203, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686306320, "dur":3241, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686309809, "dur":2862, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686312823, "dur":3271, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686316238, "dur":2631, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686319015, "dur":2807, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686327900, "dur":369, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1690899686321965, "dur":6320, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686328391, "dur":693, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1690899686329088, "dur":2689, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686332019, "dur":1896, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686334022, "dur":2605, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686336732, "dur":2740, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686339607, "dur":3506, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686348169, "dur":90, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1690899686343304, "dur":4976, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686348381, "dur":877, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/InvestINGame_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686350173, "dur":3892, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686354173, "dur":2803, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686359022, "dur":302, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1690899686357098, "dur":2240, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686359989, "dur":3024, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686363117, "dur":1922, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1690899686369043, "dur":159, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1690899686365133, "dur":4085, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/sharedassets1.assets" }}
+,{ "pid":12345, "tid":7, "ts":1690899686375336, "dur":52, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1690899686369380, "dur":6041, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":7, "ts":1690899686375547, "dur":52, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1690899686375604, "dur":3782, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/resources.assets.resS" }}
+,{ "pid":12345, "tid":7, "ts":1690899686379496, "dur":3140, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/level2" }}
+,{ "pid":12345, "tid":7, "ts":1690899686382821, "dur":7029, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/level0.resS" }}
+,{ "pid":12345, "tid":7, "ts":1690899686389971, "dur":146946, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1690899686284767, "dur":4710, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1690899686289477, "dur":1480, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1690899686290957, "dur":5390, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1690899686296378, "dur":85, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":8, "ts":1690899686296361, "dur":103, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":8, "ts":1690899686297398, "dur":4664, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":8, "ts":1690899686302144, "dur":74, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":8, "ts":1690899686302603, "dur":2045, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":8, "ts":1690899686304738, "dur":65, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\2.0\\machine.config" }}
+,{ "pid":12345, "tid":8, "ts":1690899686304735, "dur":69, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":8, "ts":1690899686305234, "dur":2127, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":8, "ts":1690899686308243, "dur":6953, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":8, "ts":1690899686315313, "dur":4395, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":8, "ts":1690899686321574, "dur":5470, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":8, "ts":1690899686327158, "dur":2318, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":8, "ts":1690899686329620, "dur":2895, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":8, "ts":1690899686332673, "dur":3306, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1690899686336110, "dur":3305, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1690899686339518, "dur":4034, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1690899686348430, "dur":162, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1690899686344243, "dur":4659, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1690899686349023, "dur":2662, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1690899686351869, "dur":5684, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1690899686357682, "dur":112, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1690899686357902, "dur":2015, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1690899686360156, "dur":2828, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/InvestINGame_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1690899686363124, "dur":100, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.5f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\UnityPlayer.dll" }}
+,{ "pid":12345, "tid":8, "ts":1690899686363122, "dur":104, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Builds/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":8, "ts":1690899686363242, "dur":37458, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Builds/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":8, "ts":1690899686400796, "dur":136108, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1690899686542335, "dur":1831, "ph":"X", "name": "ProfilerWriteOutput" }
+,
